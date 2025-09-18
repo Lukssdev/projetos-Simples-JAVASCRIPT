@@ -1,0 +1,25 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.area {
+    display: flex;
+        justify-content: center;
+        align-items: anchor-center;
+}
+
+button img {
+    width: 20px;
+    height: 20px;
+}
+.botao-direito img{
+    transform: scaleX(-1)
+}
+img {
+    height: 400px;
+    width: 600px;
+}
+.off {
+    display: none;
+}

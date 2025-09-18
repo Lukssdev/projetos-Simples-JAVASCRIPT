@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatura</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="termometro">
+        <h1>clima</h1>
+        <form class="campo">
+            <input type="search" id="serchInput">
+            <button>buscar</button>
+        </form>
+
+        <div class="resposta off">
+            <div><h2 id="titulo">---</h2></div>
+
+            <div id="info">
+
+                <div class="Temperatura">
+                    <div class="Graus">
+                        <h4>Temperatura:</h4>
+                        <h3 id="Temperatura-text"> --- C <sub>Cº</sub> </h3>
+                        <img id="Imagem-graus" src='https://openweathermap.org/img/wn/10d@2x.png'>
+                    </div>
+                    <img src="" alt="">
+                </div>
+
+                <div class="vento">
+                    <div class="kilometros">
+                        <h4>vento:</h4>
+                        <h3 id="Velocidade-vento-text"><sub> -- km/h</sub> </h3>
+                        </div>
+                    <div class="ventoArea">
+                        <div class="ventoPonto" style="transform: rotate(0deg);"><div id="pau"></div></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div id="aviso"></div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

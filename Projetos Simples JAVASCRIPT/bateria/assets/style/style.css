@@ -1,0 +1,49 @@
+body {
+    background-color: #333333;
+    display: flex;
+    justify-content: center;
+}
+.bateria {
+    display: flex;
+    flex-direction: column;
+    margin-top: 260px;
+    width: 400px;
+}
+.teclas {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.tecla {
+    border: white 3px solid;
+    color: white;
+    padding: 40px;  
+    width: 40px; 
+    display: flex;
+    justify-content: center;
+    font-size: 40px
+}
+
+input {
+    margin-top: 10px;
+    height: 50px;
+    font-size: 20px;
+}
+button {
+    font-size: 16px;
+    padding-top:10px;
+    padding-bottom: 10px; 
+    background-color: #333333;
+    color: white;
+    border: white 3px solid;
+    margin-top: 14px;
+}
+
+/*Após Clique*/
+
+.tecla.amarela {
+    color: greenyellow;
+    border: greenyellow 3px solid;
+}

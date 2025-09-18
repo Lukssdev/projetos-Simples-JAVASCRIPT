@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="Pomodoro-area">
+        <div class="Pomodoro-Number"><h1 class="Number">25:00</h1></div>
+        <div class="Pomodoro-butons">
+            <div class="button stop-button" onclick="PararContador()">STOP</div>
+            <div  class="button reset-button" onclick="ResetarContador()">RESET</div>
+            <div  class="button start-button" onclick="IniciarContador()">START</div>
+
+        </div>
+       <div class="relogio"> <img src="assets/imgs/relogio.png" alt=""> </div>
+    </div>
+
+    <audio src="assets/sounds/scotland-eas-alarm-phone-353694.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

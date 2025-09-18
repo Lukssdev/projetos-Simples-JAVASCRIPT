@@ -1,0 +1,70 @@
+body {
+    background-color: rgb(84, 14, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+    flex-direction: column;
+}
+.Progress-bar-area {
+    display: flex;
+    align-items: center;
+}
+.steps {
+    display:flex ;
+    width: 550px;
+    justify-content: space-between;
+
+}
+.step {
+    background-color: transparent;
+    padding: 10px;
+    background-color: white;
+    border-radius: 100px;
+    border: black solid 5px;
+    z-index: 1;
+}
+
+.border-area {
+    position: absolute;
+    background-color: rgb(59, 59, 59);
+    height: 5px;
+    width: 550px;
+    display: flex;
+}
+
+
+.border {
+    transition: width 0.5s ease; /* 👈 aqui está a animação */
+    height: 5px;
+    background-color: green;    
+    width: 0%; /* fator que sera alterado */
+
+}
+.step-image {
+    display: flex;
+    justify-content: center;
+    height: 14px;
+    z-index: 1;
+}
+.botões {
+    display: flex;
+    width:231px ;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+.botões div {
+    background-color: white;
+    border: solid black 4px;
+    padding: 11px 16px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.botões div img {
+    height: 20px;
+}
+.botão-direita img {
+    transform: scaleX(-1)
+}
+

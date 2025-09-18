@@ -1,0 +1,37 @@
+body {
+    background-color: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    height: 100vh;
+    width: 100vw;
+}
+
+.cord-area {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+
+}
+.cord-area-x, .cord-area-y {
+    border: solid 2px black;
+    padding: 30px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h2 {
+    display: flex;
+    justify-content: center;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+canvas {
+   height: 100%;
+    width: 100%;
+}

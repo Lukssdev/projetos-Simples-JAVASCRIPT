@@ -1,0 +1,17 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    flex-direction: column;
+}
+.oculto {
+    display: none;
+} 
+.botões {
+    display: flex;
+}
+#Parar-o-automatico {
+    display: flex;
+    align-items: center;
+}

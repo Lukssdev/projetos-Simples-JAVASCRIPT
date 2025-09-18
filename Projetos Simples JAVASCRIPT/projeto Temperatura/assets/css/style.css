@@ -1,0 +1,105 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(83, 83, 83);
+}
+.termometro {
+    display: flex;
+    flex-direction: column;
+    margin-top: 270px;
+}
+.termometro h1 {
+    display: flex;
+    font-family: sans-serif;
+    color: white;
+    justify-content: center;
+}
+.termometro input {
+    height: 39px;
+    font-size: 19px;
+    border-radius: 6px;
+}
+.termometro button {
+    height: 40px;
+    font-size: 15px;
+    border-radius: 10px;
+
+    background-color: rgb(117, 117, 117);
+    color: white;
+}
+.campo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.resposta {
+    display: flex;
+    margin-top: 14px;
+    border-radius: 11px;
+    border: 1px white solid;
+    justify-content: center;
+    align-items:center ;
+    flex-direction: column;
+    background-color: rgb(50, 50, 50);
+}
+
+.termometro h2 {
+    color: white;
+}
+.termometro h4 {
+    display: flex;
+    justify-content: center;  
+    color: rgb(113, 113, 113);
+    }
+.termometro h3 {
+    display: flex;
+    font-size: 25px;
+    justify-content: center;  
+    color: white;
+
+}
+#info {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+}
+#aviso {
+    color: white;
+    margin-top: 14px;
+    font-size: 20px;
+    font-family: sans-serif;
+    align-items: center;
+}
+.off {
+    display: none;
+}
+.ventoPonto {
+    margin-left: 15px;
+    height: 60px;
+    width: 60px;
+    border-radius: 60px;
+    border: solid white 2px;
+}
+.pau {
+    height: 3px;
+    width: 28px;
+    display: flex;
+    
+}
+.ventoPonto {
+    margin-top: 9px;
+    width: 23px;
+    height: 1px;
+    background-color: #FFF;
+    transform-origin: left;
+}
+.ventoArea {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #FFF;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-top: 25px;
+}

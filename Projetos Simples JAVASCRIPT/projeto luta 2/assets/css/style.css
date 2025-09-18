@@ -1,0 +1,26 @@
+.fight-area {
+    display: flex;
+    gap: 20px;
+}
+
+#caracter, #monster {
+    flex: 1;
+}
+
+.life-bar {
+    height: 10px;
+    border:1px solid #333 ;
+    border-radius:5px ;
+}
+.life-bar .bar {
+    height: inherit;
+    background-color: red;
+    border-radius: 5px;
+}
+
+.log {
+    border: #999 1px dotted;
+    height: 200px;
+    flex-direction: column;
+    overflow-y: scroll;
+}
